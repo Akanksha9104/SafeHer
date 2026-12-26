@@ -1,213 +1,185 @@
-# 🛡️ SafeHer – Your Safety, Your Power
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Project-Women's%20Safety-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Stack-MERN-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Live-brightgreen?style=for-the-badge" />
-</p>
+# 🛡️ SafeHer
 
-<p align="center">
-  **A little more prepared. A little more empowered.**
-  
-  A full-stack women’s safety companion built using the MERN stack to help users organize trusted contacts, capture their location, manage safety reminders and document incidents in one place.
-</p>
+### Your Safety, Your Power.
 
-<p align="center">
-  🌐 **Live Demo:** [https://safe-her-ruddy.vercel.app/](https://safe-her-ruddy.vercel.app/)
-  <br/>
-  💻 **Source Code:** [GitHub Repository](https://github.com/Akanksha9104/SafeHer)
-</p>
+**A personal safety companion designed to help women stay prepared, connected, and informed.**
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://safe-her-ruddy.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Akanksha9104/SafeHer)
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Node](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+
+<br/>
+
+<img src="docs/images/Screenshot%202026-12-26%20220617.png" width="850" alt="SafeHer Login Page"/>
+
+</div>
 
 ---
 
 ## 📌 Table of Contents
 
-- [Overview](#-overview)
+- [About the Project](#-about-the-project)
 - [Live Application](#-live-application)
-- [Screenshots](#-screenshots)
-- [Features](#-features)
+- [Features](#-key-features)
+- [Application Preview](#-application-preview)
 - [Technology Stack](#-technology-stack)
-- [Application Architecture](#-application-architecture)
-- [Project Structure](#-project-structure)
+- [Project Architecture](#-project-architecture)
 - [Getting Started](#-getting-started)
 - [Environment Variables](#-environment-variables)
 - [Deployment](#-deployment)
-- [Future Improvements](#-future-improvements)
+- [Future Enhancements](#-future-enhancements)
 - [Safety Disclaimer](#-safety-disclaimer)
 - [Author](#-author)
 
 ---
 
-## 🌸 Overview
+## 💜 About the Project
 
-**SafeHer** is a women’s safety companion application designed to provide a centralized digital space for personal safety information.
+SafeHer is a full-stack women’s safety companion application developed using the MERN stack.
 
-The application allows users to create an account, maintain trusted contacts, capture their current location, use a safety countdown timer and save incident reports.
+The application provides a centralized personal safety workspace where users can manage trusted contacts, capture their current location, maintain incident records, and use a safety timer.
 
-It focuses on providing an accessible, responsive and easy-to-use interface while demonstrating full-stack web development concepts such as authentication, REST APIs, database operations and deployment.
+The goal is to make essential personal safety tools accessible through a simple, responsive, and user-friendly interface.
+
+**Our Vision:** Empower women with accessible digital tools that support awareness, preparedness, and personal safety.
+
+---
 
 ## 🌐 Live Application
 
-<p align="center">
-  <a href="https://safe-her-ruddy.vercel.app/">
-    <img src="https://img.shields.io/badge/OPEN%20SAFEHER-Live%20Demo-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+🚀 **Explore SafeHer:**  
+https://safe-her-ruddy.vercel.app/
 
-**Frontend:** Vercel  
-**Backend:** Render  
-**Database:** MongoDB Atlas
+The application is deployed using:
 
----
-
-## 🖥️ Screenshots
-
-### 1. Login Page
-
-<p align="center">
-  <img src="docs/images/login.png" alt="SafeHer Login Page" width="90%" />
-</p>
-
-*Secure user authentication with a clean and responsive interface.*
-
-### 2. Dashboard
-
-<p align="center">
-  <img src="docs/images/dashboard.png" alt="SafeHer Dashboard" width="90%" />
-</p>
-
-*Centralized dashboard providing access to the application's safety features.*
-
-### 3. Trusted Contacts
-
-<p align="center">
-  <img src="docs/images/trusted-contacts.png" alt="SafeHer Trusted Contacts" width="90%" />
-</p>
-
-*Add, view, edit and manage trusted emergency contacts.*
-
-### 4. Location Sharing
-
-<p align="center">
-  <img src="docs/images/location-sharing.png" alt="SafeHer Location Sharing" width="90%" />
-</p>
-
-*Capture current location using browser geolocation permission.*
-
-### 5. Location Map
-
-<p align="center">
-  <img src="docs/images/map.png" alt="SafeHer Location Map" width="90%" />
-</p>
-
-*Location coordinates and map access.*
-
-### 6. Safety Timer
-
-<p align="center">
-  <img src="docs/images/safety-timer.png" alt="SafeHer Safety Timer" width="90%" />
-</p>
-
-*A countdown timer designed to support personal check-in reminders.*
-
-### 7. Incident Reports
-
-<p align="center">
-  <img src="docs/images/incident-reports.png" alt="SafeHer Incident Reports" width="90%" />
-</p>
-
-*Record and manage personal safety-related incidents.*
-
-### 8. Settings
-
-<p align="center">
-  <img src="docs/images/settings.png" alt="SafeHer Settings" width="90%" />
-</p>
-
-*Manage account information and log out securely.*
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
 | Feature | Description |
 |---|---|
-| 🔐 User Authentication | Registration and login using hashed passwords and JWT authentication. |
-| 📊 Dashboard | Centralized overview of the user's safety workspace. |
-| 👥 Trusted Contacts | Create, view, update and delete trusted contacts. |
-| 📍 Location Sharing | Capture current geographical coordinates through browser permission. |
-| ⏱️ Safety Timer | Countdown timer for personal journey and check-in reminders. |
-| 📝 Incident Reports | Create and view personal incident reports. |
-| 🚨 SOS Demo | Demonstration workflow that records an SOS event in the database. |
-| ⚙️ Account Settings | View account information and log out. |
-| 📱 Responsive UI | Lavender and purple themed interface designed for different screen sizes. |
+| 🔐 Authentication | Secure registration and login using hashed passwords and JWT |
+| 🏠 Dashboard | Centralized personal safety workspace |
+| 👥 Trusted Contacts | Add, edit, view, and delete emergency contacts |
+| 📍 Location Sharing | Capture current geographical coordinates using browser permission |
+| ⏱️ Safety Timer | Countdown timer for personal check-in reminders |
+| 📝 Incident Reports | Create and manage personal incident records |
+| 🚨 SOS Demo | Demonstration workflow that records an in-app alert |
+| ⚙️ Settings | View account information and log out securely |
+| 📱 Responsive UI | Clean and responsive lavender-purple interface |
 
 ---
 
-## 🧰 Technology Stack
+## 🖥️ Application Preview
+
+### 1. Login Page
+
+Secure login interface for registered users.
+
+![SafeHer Login](docs/images/Screenshot%202026-12-26%20220617.png)
+
+### 2. Dashboard
+
+A centralized overview of personal safety tools, quick actions, and recent activity.
+
+![SafeHer Dashboard](docs/images/Screenshot%202026-12-26%20220625.png)
+
+### 3. Trusted Contacts
+
+Manage your personal trusted circle by adding, editing, and deleting contacts.
+
+![Trusted Contacts](docs/images/Screenshot%202026-12-26%20220631.png)
+
+### 4. Location Sharing
+
+Capture your current location through browser geolocation permission and view coordinates.
+
+![Location Sharing](docs/images/Screenshot%202026-12-26%20220650.png)
+
+### 5. Safety Timer
+
+Use a countdown timer as a personal journey or check-in reminder.
+
+![Safety Timer](docs/images/Screenshot%202026-12-26%20220704.png)
+
+### 6. Incident Reports
+
+Record personal safety concerns and maintain incident reports within your account.
+
+![Incident Reports](docs/images/Screenshot%202026-12-26%20220707.png)
+
+### 7. Settings
+
+View account details and manage your session.
+
+![Settings](docs/images/Screenshot%202026-12-26%20220711.png)
+
+---
+
+## 🛠️ Technology Stack
 
 ### Frontend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,js,html,css" />
-</p>
-
-- React.js – Component-based user interface
-- Vite – Frontend development and build tool
-- JavaScript – Application functionality
-- HTML5 – Application structure
-- CSS3 – Styling and responsive layouts
+[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)](https://vite.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
 ### Backend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-- Node.js – Server-side JavaScript runtime
-- Express.js – REST API development
-- JWT – Authentication and authorization
-- bcrypt – Password hashing
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)](https://expressjs.com/)
+[![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)](https://jwt.io/)
+[![Bcrypt](https://img.shields.io/badge/Password_Hashing-Security-green?style=flat)](https://www.npmjs.com/package/bcryptjs)
 
 ### Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb" />
-</p>
-
-- MongoDB – NoSQL database
-- Mongoose – MongoDB object modeling
-- MongoDB Atlas – Cloud database hosting
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat)](https://mongoosejs.com/)
 
 ### Tools & Deployment
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
-</p>
-
-- Git & GitHub – Version control and source code management
-- VS Code – Development environment
-- Render – Backend deployment
-- Vercel – Frontend deployment
-- MongoDB Atlas – Cloud database hosting
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)](https://render.com/)
 
 ---
 
-## 🏗️ Application Architecture
+## 🏗️ Project Architecture
 
-```mermaid
-flowchart TD
-    A[User] --> B[React + Vite Frontend]
-    B --> C[Express REST API]
-    C --> D[JWT Authentication]
-    C --> E[Mongoose]
-    E --> F[(MongoDB Atlas)]
-    B --> G[Browser Geolocation API]
-    B --> H[Safety Timer]
-```
-
-### Application Workflow
-
-1. User registers or logs in.
-2. Backend validates credentials and issues a JWT.
-3. Frontend accesses protected application features.
+```text
+SafeHer/
+│
+├── safeher/
+│   │
+│   ├── client/                 # React + Vite frontend
+│   │   ├── src/
+│   │   ├── public/
+│   │   ├── package.json
+│   │   └── .env.example
+│   │
+│   ├── server/                 # Node + Express backend
+│   │   ├── src/
+│   │   │   ├── middleware/
+│   │   │   ├── models/
+│   │   │   ├── routes/
+│   │   │   └── utils/
+│   │   ├── server.js
+│   │   ├── package.json
+│   │   └── .env.example
+│   │
+│   ├── docs/
+│   │   └── images/             # Application screenshots
+│   │
+│   └── README.md
+│
+└── .gitignore
