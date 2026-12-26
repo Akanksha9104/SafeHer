@@ -1,8 +1,5 @@
 # 🛡️ SafeHer – Your Safety, Your Power
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Akanksha9104/SafeHer/main/safeher/docs/images/Screenshot%202026-12-26%20220617.png" width="150" alt="SafeHer Logo">
-</p>
 
 <h3 align="center">A little more prepared. A little more empowered.</h3>
 
